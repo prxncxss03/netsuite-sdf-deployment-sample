@@ -1,0 +1,22 @@
+<prompt scriptid="custprompt1092">
+  <action>-25</action>
+  <agent></agent>
+  <description></description>
+  <fieldid>aidescription</fieldid>
+  <frequencypenalty>0</frequencypenalty>
+  <language>pt</language>
+  <languagevariant></languagevariant>
+  <maxtokens>0</maxtokens>
+  <modelfamily>COHERE_COMMAND</modelfamily>
+  <name>Translate prompt for AI description on workflow state custom field in portuguese</name>
+  <preamble></preamble>
+  <presencepenalty>0</presencepenalty>
+  <prompttype>TEXTENHANCE</prompttype>
+  <record></record>
+  <recordtype>workflowstatecustomfield</recordtype>
+  <report></report>
+  <temperature>0.2</temperature>
+  <template>Disabled</template>
+  <topk>0</topk>
+  <topp>0.7</topp>
+</prompt>

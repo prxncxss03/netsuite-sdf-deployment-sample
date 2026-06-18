@@ -1,0 +1,22 @@
+<prompt scriptid="custprompt1127">
+  <action>-89</action>
+  <agent></agent>
+  <description></description>
+  <fieldid>aidescription</fieldid>
+  <frequencypenalty>0</frequencypenalty>
+  <language>ru</language>
+  <languagevariant></languagevariant>
+  <maxtokens>0</maxtokens>
+  <modelfamily>COHERE_COMMAND</modelfamily>
+  <name>Partial clean up prompt for AI description on transaction body custom field in russian</name>
+  <preamble></preamble>
+  <presencepenalty>0</presencepenalty>
+  <prompttype>TEXTENHANCE</prompttype>
+  <record></record>
+  <recordtype>transactionbodycustomfield</recordtype>
+  <report></report>
+  <temperature>0.2</temperature>
+  <template>Disabled</template>
+  <topk>0</topk>
+  <topp>0.7</topp>
+</prompt>

@@ -1,0 +1,34 @@
+<customlist scriptid="customlist138">
+  <description></description>
+  <isinactive>F</isinactive>
+  <ismatrixoption>F</ismatrixoption>
+  <isordered>T</isordered>
+  <name>Equipment Status</name>
+  <customvalues>
+    <customvalue scriptid="val_89204_td3090670_561">
+      <abbreviation>A</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Available</value>
+    </customvalue>
+    <customvalue scriptid="val_89205_td3090670_685">
+      <abbreviation>A</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Assigned</value>
+    </customvalue>
+    <customvalue scriptid="val_89206_td3090670_634">
+      <abbreviation>U</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Under Maintenance</value>
+    </customvalue>
+    <customvalue scriptid="val_89207_td3090670_741">
+      <abbreviation>R</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Retired</value>
+    </customvalue>
+    <customvalue scriptid="val_89208_td3090670_695">
+      <abbreviation>L</abbreviation>
+      <isinactive>F</isinactive>
+      <value>Lost</value>
+    </customvalue>
+  </customvalues>
+</customlist>

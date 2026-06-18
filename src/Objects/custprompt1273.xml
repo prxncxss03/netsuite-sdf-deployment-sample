@@ -1,0 +1,22 @@
+<prompt scriptid="custprompt1273">
+  <action>-133</action>
+  <agent></agent>
+  <description></description>
+  <fieldid>aidescription</fieldid>
+  <frequencypenalty>0</frequencypenalty>
+  <language>th</language>
+  <languagevariant></languagevariant>
+  <maxtokens>0</maxtokens>
+  <modelfamily>COHERE_COMMAND</modelfamily>
+  <name>Partial translate prompt for AI description on item custom field in thai</name>
+  <preamble></preamble>
+  <presencepenalty>0</presencepenalty>
+  <prompttype>TEXTENHANCE</prompttype>
+  <record></record>
+  <recordtype>itemcustomfield</recordtype>
+  <report></report>
+  <temperature>0.2</temperature>
+  <template>Disabled</template>
+  <topk>0</topk>
+  <topp>0.7</topp>
+</prompt>

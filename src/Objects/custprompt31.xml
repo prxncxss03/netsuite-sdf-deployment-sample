@@ -1,0 +1,22 @@
+<prompt scriptid="custprompt31">
+  <action>-42</action>
+  <agent></agent>
+  <description></description>
+  <fieldid>aidescription</fieldid>
+  <frequencypenalty>0</frequencypenalty>
+  <language>cs</language>
+  <languagevariant></languagevariant>
+  <maxtokens>0</maxtokens>
+  <modelfamily>COHERE_COMMAND</modelfamily>
+  <name>Partial translate prompt for AI description on crm custom field in czech</name>
+  <preamble></preamble>
+  <presencepenalty>0</presencepenalty>
+  <prompttype>TEXTENHANCE</prompttype>
+  <record></record>
+  <recordtype>crmcustomfield</recordtype>
+  <report></report>
+  <temperature>0.2</temperature>
+  <template>Disabled</template>
+  <topk>0</topk>
+  <topp>0.7</topp>
+</prompt>
